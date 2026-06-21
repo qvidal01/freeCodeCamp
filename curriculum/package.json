@@ -39,7 +39,7 @@
     "test": "NODE_OPTIONS='--max-old-space-size=7168' pnpm -s test-gen && vitest -c src/test/vitest.config.mjs"
   },
   "devDependencies": {
-    "@babel/core": "7.23.7",
+    "@babel/core": "7.29.6",
     "@babel/register": "7.23.7",
     "@total-typescript/ts-reset": "^0.6.1",
     "@types/debug": "^4.1.12",
@@ -48,11 +48,11 @@
     "@types/string-similarity": "^4.0.2",
     "@vitest/ui": "^3.2.4",
     "glob": "8.1.0",
-    "joi": "17.12.2",
+    "joi": "17.13.4",
     "joi-objectid": "3.0.1",
     "js-yaml": "4.0.0",
     "jsdom": "16.7.0",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "mocha": "10.3.0",
     "mock-require": "3.0.3",
     "ora": "5.4.1",
@@ -61,6 +61,6 @@
     "readdirp": "3.6.0",
     "sirv": "^3.0.2",
     "string-similarity": "4.0.4",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   }
 }
